@@ -102,6 +102,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 
 - [BitChord](https://github.com/kushagrasinghx/BitChord/)
 - [cloudmus](https://github.com/cloudmus/cloudmus)
+- [Feishin](https://github.com/jeffvli/feishin)
 - [Levyra](https://github.com/LUC4N3X/Levyra-deepsound)
 - [limusic](https://github.com/SimoHypers/limusic)
 - [Metrolist](https://github.com/MetrolistGroup/Metrolist)
@@ -126,6 +127,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 #### Online Streaming Clients (macOS)
 
 - [BitChord](https://github.com/kushagrasinghx/BitChord/)
+- [Feishin](https://github.com/jeffvli/feishin)
 - [limusic](https://github.com/SimoHypers/limusic)
 - [Metrolist](https://github.com/MetrolistGroup/Metrolist)
 - [Mixtapes](https://github.com/m-obeid/Mixtapes)
@@ -148,6 +150,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 
 - [BitChord](https://github.com/kushagrasinghx/BitChord/)
 - [cloudmus](https://github.com/cloudmus/cloudmus)
+- [Feishin](https://github.com/jeffvli/feishin)
 - [Levyra](https://github.com/LUC4N3X/Levyra-deepsound)
 - [limusic](https://github.com/SimoHypers/limusic)
 - [Metrolist](https://github.com/MetrolistGroup/Metrolist)
@@ -169,6 +172,7 @@ This repository lists free and open-source (FOSS) music applications that serve 
 
 ## Web Applications
 
+- [Feishin](https://github.com/jeffvli/feishin)
 - [Monochrome](https://monochrome.st/)
 
 ---
